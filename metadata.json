@@ -1,0 +1,5 @@
+{
+  "name": "SmartCity",
+  "description": "Application de signalement d'incidents citoyens avec cartographie et temps réel.",
+  "requestFramePermissions": ["geolocation", "camera"]
+}
